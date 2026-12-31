@@ -1,14 +1,29 @@
-- label: Welcome and workshop introduction
-  detail: Opening remarks and framing questions for HOUR
+- time: "1:00–1:10 PM"
+  label: "Opening remarks"
 
-- label: Invited keynote talks
-  detail: Perspectives spanning human-centric vision, motion, egocentric understanding, and embodied AI
+- time: "1:10–1:40 PM"
+  label: "Keynote 1: Kristen Grauman"
 
-- label: Contributed oral presentations
-  detail: Selected archival and non-archival contributions
+- time: "1:40–2:10 PM"
+  label: "Keynote 2: Chen Chen"
 
-- label: Poster session and discussion
-  detail: Interactive presentation of accepted work
+- time: "2:10–2:40 PM"
+  label: "Keynote 3: Xiaoming Liu"
 
-- label: Closing remarks
-  detail: Workshop summary and future community activities
+- time: "2:40–3:00 PM"
+  label: "Contributed oral presentations"
+
+- time: "3:00–3:45 PM"
+  label: "Poster session and coffee break"
+
+- time: "3:45–3:50 PM"
+  label: "Transition"
+
+- time: "3:50–4:20 PM"
+  label: "Keynote 4: Michael Wray (virtual)"
+
+- time: "4:20–4:50 PM"
+  label: "Keynote 5: Guodong Ding (tentatively virtual)"
+
+- time: "4:50–5:00 PM"
+  label: "Awards and closing remarks"
