@@ -139,12 +139,10 @@ img { max-width: 100%; }
 .timeline-item time { color: var(--teal); font-weight: 800; }
 .timeline-item p { margin: 0; }
 .small-note { color: var(--ink-soft); font-size: .85rem; }
-.program-list { border-top: 1px solid #d9d4c9; }
-.program-item { display: grid; grid-template-columns: 48px 1fr 90px; align-items: center; gap: 22px; padding: 24px 0; border-bottom: 1px solid #d9d4c9; }
-.program-item > span { color: var(--teal); font-family: "Newsreader", serif; font-size: 1.7rem; font-weight: 700; }
-.program-item h3, .program-item p { margin: 0; }
-.program-item p { color: var(--ink-soft); font-size: .88rem; }
-.program-item time { justify-self: end; color: var(--ink-soft); font-size: .82rem; font-weight: 800; }
+.program-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid #d9d4c9; }
+.program-item { display: grid; grid-template-columns: 10rem 1fr; align-items: baseline; gap: 22px; padding: 15px 0; border-bottom: 1px solid #d9d4c9; }
+.program-time { color: #156970; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.program-item h3 { margin: 0; font-size: 1.1rem; line-height: 1.4; }
 .committee-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .committee-card { display: flex; align-items: center; gap: 14px; padding: 17px; border: 1px solid #d9d4c9; border-radius: 18px; background: var(--white); }
 .committee-card p { margin: 0; color: var(--ink-soft); font-size: .82rem; }
@@ -193,9 +191,7 @@ img { max-width: 100%; }
   .lead-grid, .section-heading-row, .track-grid, .contact-inner { grid-template-columns: 1fr; gap: 24px; }
   .questions, .topic-grid, .speakers-grid, .organizers-grid, .committee-grid { grid-template-columns: 1fr; }
   .speaker-card { min-height: 320px; }
-  .timeline-item { grid-template-columns: 1fr; gap: 4px; }
-  .program-item { grid-template-columns: 38px 1fr; }
-  .program-item time { display: none; }
+  .timeline-item, .program-item { grid-template-columns: 1fr; gap: 4px; }
   .footer-inner { display: grid; }
 }
 
